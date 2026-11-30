@@ -20,7 +20,7 @@ export function createArrList(arr) {
 
 export function createLink() {
     const link = document.createElement('a');
-    link.setAttribute('href', 'https://tensor.ru');
+    link.setAttribute('href', 'https://tensor.ru/');
     link.textContent = 'tensor';
 
     let isClickedOnce = false;
